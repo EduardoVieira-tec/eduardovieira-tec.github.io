@@ -1,373 +1,405 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <meta
-        name="description"
-        content="Portfólio de Eduardo Vieira, desenvolvedor Front-End em formação."
-    >
+      name="description"
+      content="Portfólio de Eduardo Vieira, desenvolvedor Front-End em formação."
+    />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
-        rel="stylesheet"
-    >
-    <link rel="stylesheet" href="style.css">
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
 
     <title>Eduardo Vieira | Portfólio</title>
-</head>
+  </head>
 
-<body>
-
+  <body>
     <header class="cabecalho">
+      <a href="#inicio" class="logo"> Eduardo<span>Vieira</span> </a>
 
-        <a href="#inicio" class="logo">
-            Eduardo<span>Vieira</span>
-        </a>
+      <nav class="menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#certificados">Certificados</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
 
-        <nav class="menu">
-            <a href="#sobre">Sobre</a>
-            <a href="#habilidades">Habilidades</a>
-            <a href="#certificados">Certificados</a>
-            <a href="#projetos">Projetos</a>
-            <a href="#contato">Contato</a>
-        </nav>
-
-        <a href="/Dados/arquivos/Currículo_Eduardo_Vieira2.pdf" 
-                    download="Currículo_Eduardo_Vieira.pdf"
-                    class="bnt-download"
-                    >Baixar currículo</a>
-
+      <a
+        href="/Dados/arquivos/Currículo_Eduardo_Vieira2.pdf"
+        download="Currículo_Eduardo_Vieira.pdf"
+        class="bnt-download"
+        >Baixar currículo</a
+      >
     </header>
 
     <main>
+      <!-- INÍCIO -->
 
-        <!-- INÍCIO -->
+      <section id="inicio" class="hero">
+        <div class="hero-conteudo">
+          <p class="apresentacao">Olá, eu sou</p>
 
-        <section id="inicio" class="hero">
+          <h1>Eduardo Vieira</h1>
 
-            <div class="hero-conteudo">
+          <div class="hero-botoes">
+            <a href="#projetos" class="botao botao-principal"> Ver projetos </a>
+          </div>
+        </div>
 
-                <p class="apresentacao">Olá, eu sou</p>
+        <div class="foto-container">
+          <img
+            src="/Dados/minhas fotos/Foto de Eduardo.png"
+            alt="Foto profissional de Eduardo Vieira"
+          />
+        </div>
+      </section>
 
-                <h1>Eduardo Vieira</h1>
+      <!-- SOBRE -->
 
-            <div class="hero-botoes">
+      <section id="sobre" class="secao">
+        <p class="secao-destaque">Conheça um pouco mais</p>
 
-                    <a href="#projetos" class="botao botao-principal">
-                        Ver projetos
-                    </a>
+        <h2>Sobre mim</h2>
+
+        <div class="sobre-conteudo">
+          <p>
+            Sou estudante de Desenvolvimento Front-End pelo Senac, com
+            conhecimentos em HTML, CSS, JavaScript, Bootstrap, responsividade,
+            Git e GitHub.
+          </p>
+
+          <p>
+            Também sou Técnico em Design de Interiores e possuo experiência
+            profissional na área administrativa, utilizando Excel, gestão de
+            chamados e organização de informações.
+          </p>
+
+          <p>
+            Estou desenvolvendo projetos para aprimorar minhas habilidades e
+            construir minha carreira na área de tecnologia.
+          </p>
+        </div>
+      </section>
+
+      <!-- HABILIDADES -->
+
+      <section id="habilidades" class="secao">
+        <p class="secao-destaque">Tecnologias que estou aprendendo</p>
+
+        <h2>Minhas habilidades</h2>
+
+        <div class="habilidades-grid">
+          <article class="habilidade-card">
+            <h3>HTML</h3>
+            <p>Estruturação de páginas com HTML semântico.</p>
+          </article>
+
+          <article class="habilidade-card">
+            <h3>CSS</h3>
+            <p>Estilização, Flexbox, Grid e responsividade.</p>
+          </article>
+
+          <article class="habilidade-card">
+            <h3>JavaScript</h3>
+            <p>Interatividade, eventos e lógica de programação.</p>
+          </article>
+
+          <article class="habilidade-card">
+            <h3>Bootstrap</h3>
+            <p>Criação de páginas responsivas com componentes.</p>
+          </article>
+
+          <article class="habilidade-card">
+            <h3>Git e GitHub</h3>
+            <p>Versionamento e publicação de projetos.</p>
+          </article>
+
+          <article class="habilidade-card">
+            <h3>Excel</h3>
+            <p>Organização, atualização e controle de informações.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="certificados" class="secao">
+        <p class="secao-destaque">Certificados de cursos concluídos</p>
+
+        <h2>Minhas certificações</h2>
+
+        <div class="certificados-grid">
+          <article class="certificado-card">
+            <a
+              href="/Dados/certificados/Comunicacao_assertiva-1.jpg"
+              aria-label="Abrir certificado de Comunicação Assertiva"
+            >
+              <img
+                src="/Dados/certificados/Comunicacao_assertiva-1.jpg"
+                alt="Certificado de Comunicação Assertiva"
+              />
+            </a>
+            <p>Comunicação Assertiva</p>
+          </article>
+
+          <article class="certificado-card">
+            <a
+              href="/Dados/certificados/Comunicacao_Empresarial-1.jpg"
+              aria-label="Abrir certificado de Comunicação Empresarial"
+            >
+              <img
+                src="/Dados/certificados/Comunicacao_Empresarial-1.jpg"
+                alt="Certificado de Comunicação Empresarial"
+              />
+            </a>
+            <p>Comunicação Empresarial</p>
+          </article>
+
+          <article class="certificado-card">
+            <a
+              href="/Dados/certificados/Educacao_Financeira-1.jpg"
+              aria-label="Abrir certificado de Educação Financeira"
+            >
+              <img
+                src="/Dados/certificados/Educacao_Financeira-1.jpg"
+                alt="Certificado de Educação Financeira"
+              />
+            </a>
+            <p>Educação Financeira</p>
+          </article>
+
+          <!-- CERTIFICADOS QUE FICAM ESCONDIDOS ATÉ CLICAR EM "VER MAIS" -->
+
+          <article class="certificado-card certificado-extra">
+            <a
+              href="/Dados/certificados/Excel-1.jpg"
+              aria-label="Abrir certificado de Excel"
+            >
+              <img
+                src="/Dados/certificados/Excel-1.jpg"
+                alt="Certificado de Excel"
+              />
+            </a>
+            <p>Excel</p>
+          </article>
+
+          <article class="certificado-card certificado-extra">
+            <a
+              href="/Dados/certificados/Produtividade_Bing_Chat-1.jpg"
+              aria-label="Abrir certificado de Produtividade Utilizando o BingChat"
+            >
+              <img
+                src="/Dados/certificados/Produtividade_Bing_Chat-1.jpg"
+                alt="Certificado de Produtividade Utilizando o BingChat"
+              />
+            </a>
+            <p>Produtividade Utilizando o BingChat</p>
+          </article>
+
+          <article class="certificado-card certificado-extra">
+            <a
+              href="/Dados/certificados/Sensibilização para a segurança digital.png"
+              aria-label="Abrir certificado de Sensibilização para a Segurança Digital"
+            >
+              <img
+                src="/Dados/certificados/Sensibilização para a segurança digital.png"
+                alt="Certificado de Sensibilização para a Segurança Digital"
+              />
+            </a>
+            <p>Sensibilização para a Segurança Digital</p>
+          </article>
+
+          <article class="certificado-card certificado-extra">
+            <a
+              href="/Dados/certificados/educação financeira senac.jpeg"
+              aria-label="Abrir certificado de Educação Financeira Senac"
+            >
+              <img
+                src="/Dados/certificados/educação financeira senac.jpeg"
+                alt="Certificado de Educação Financeira Senac"
+              />
+            </a>
+            <p>Educação Financeira (Senac)</p>
+          </article>
+
+          <article class="certificado-card certificado-extra">
+            <a
+              href="/Dados/certificados/design de interiores.jpeg"
+              aria-label="Abrir certificado de Design de Interiores"
+            >
+              <img
+                src="/Dados/certificados/design de interiores.jpeg"
+                alt="Certificado de Design de Interiores"
+              />
+            </a>
+            <p>Design de Interiores</p>
+          </article>
+
+          <article class="certificado-card certificado-extra">
+            <a
+              href="/Dados/certificados/Desenvolvedor front-end.jpeg"
+              aria-label="Abrir certificado de Desenvolvedor Front-End"
+            >
+              <img
+                src="/Dados/certificados/Desenvolvedor front-end.jpeg"
+                alt="Certificado de Desenvolvedor Front-End"
+              />
+            </a>
+            <p>Desenvolvedor Front-End</p>
+          </article>
+
+          <p class="certificado-extra texto-extra">
+            Para ver mais detalhes sobre os certificados, clique no LinkedIn que
+            fica no final da página.
+          </p>
+        </div>
+
+        <button id="btn-ver-mais">Ver mais</button>
+      </section>
+
+      <div id="certificado-modal" class="certificado-modal" aria-hidden="true">
+    <button
+    type="button"
+    id="fechar-certificado"
+    class="fechar-certificado"
+    aria-label="Fechar certificado"
+>
+    ×
+</button>
+
+    <img id="certificado-ampliado" src="" alt="">
+</div>
+
+      <!-- PROJETOS -->
+
+      <section id="projetos" class="secao">
+        <p class="secao-destaque">Um pouco do meu trabalho</p>
+
+        <h2>Meus projetos</h2>
+
+        <div class="projetos-grid">
+          <article class="projeto-card">
+            <div class="projeto-numero">01</div>
+
+            <h3>Viagens.com</h3>
+
+            <p>
+              Site de viagens desenvolvido com HTML, CSS e JavaScript,
+              apresentando destinos pelo Brasil.
+            </p>
+
+            <div class="tecnologias">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
             </div>
 
+            <a
+              href="https://site-do-cliente-pedro-philipe-ativi.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="projeto-link"
+              >Ver projeto →
+            </a>
+          </article>
+
+          <article class="projeto-card">
+            <div class="projeto-numero">02</div>
+
+            <h3>Clube Nautico Capibaribe</h3>
+
+            <p>
+              Página criada para apresentar a história do Nautico de forma breve
+              e aprofundada.
+            </p>
+
+            <div class="tecnologias">
+              <span>HTML</span>
+              <span>CSS</span>
             </div>
 
-            <div class="foto-container">
+            <a
+              href="https://historia-do-timba.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="projeto-link"
+              >Ver projeto →
+            </a>
+          </article>
 
-                <img
-                    src="/Dados/minhas fotos/Foto de Eduardo.png"
-                    alt="Foto profissional de Eduardo Vieira"
-                >
+          <article class="projeto-card">
+            <div class="projeto-numero">03</div>
 
+            <h3>Bingo 2.0</h3>
+
+            <p>Projeto desenvolvido para fazer um sorteio real de bingo.</p>
+
+            <div class="tecnologias">
+              <span>HTML</span>
             </div>
 
-        </section>
-
-        <!-- SOBRE -->
-
-        <section id="sobre" class="secao">
-
-            <p class="secao-destaque">Conheça um pouco mais</p>
-
-            <h2>Sobre mim</h2>
-
-            <div class="sobre-conteudo">
-
-                <p>
-                    Sou estudante de Desenvolvimento Front-End pelo Senac,
-                    com conhecimentos em HTML, CSS, JavaScript, Bootstrap,
-                    responsividade, Git e GitHub.
-                </p>
-
-                <p>
-                    Também sou Técnico em Design de Interiores e possuo
-                    experiência profissional na área administrativa,
-                    utilizando Excel, gestão de chamados e organização
-                    de informações.
-                </p>
-
-                <p>
-                    Estou desenvolvendo projetos para aprimorar minhas
-                    habilidades e construir minha carreira na área de tecnologia.
-                </p>
-
-            </div>
-
-        </section>
-
-        <!-- HABILIDADES -->
-
-        <section id="habilidades" class="secao">
-
-            <p class="secao-destaque">Tecnologias que estou aprendendo</p>
-
-            <h2>Minhas habilidades</h2>
-
-            <div class="habilidades-grid">
-
-                <article class="habilidade-card">
-                    <h3>HTML</h3>
-                    <p>Estruturação de páginas com HTML semântico.</p>
-                </article>
-
-                <article class="habilidade-card">
-                    <h3>CSS</h3>
-                    <p>Estilização, Flexbox, Grid e responsividade.</p>
-                </article>
-
-                <article class="habilidade-card">
-                    <h3>JavaScript</h3>
-                    <p>Interatividade, eventos e lógica de programação.</p>
-                </article>
-
-                <article class="habilidade-card">
-                    <h3>Bootstrap</h3>
-                    <p>Criação de páginas responsivas com componentes.</p>
-                </article>
-
-                <article class="habilidade-card">
-                    <h3>Git e GitHub</h3>
-                    <p>Versionamento e publicação de projetos.</p>
-                </article>
-
-                <article class="habilidade-card">
-                    <h3>Excel</h3>
-                    <p>Organização, atualização e controle de informações.</p>
-                </article>
-
-            </div>
-
-        </section>
-
-        <section id="certificados" class="secao">
-            
-            <p class="secao-destaque">Certificados de cursos concluídos</p>
-
-            <h2>Minhas certificações</h2>
-
-            <div class="certificados-grid">
-
-                <article class="certificado-card">
-                    <img src="/Dados/certificados/Comunicacao_assertiva-1.jpg" 
-                    alt="Certificado de Comunicação Assertiva">
-                    <p>Comunicação Assertiva</p>
-                </article>
-
-                <article class="certificado-card">
-                    <img src="/Dados/certificados/Comunicacao_Empresarial-1.jpg" 
-                    alt="Certificado de Comunicação Empresarial">
-                    <p>Comunicação Empresarial</p>
-                </article>
-
-                <article class="certificado-card">
-                    <img src="/Dados/certificados/Educacao_Financeira-1.jpg" 
-                    alt="Certificado de Educação Financeira">
-                    <p>Educação Financeira</p>
-                </article>
-
-                <!--CERTIFICADOS QUE VÃO FICAR ESCONDIDOS-->
-
-                <article class="certificado-card certificado-extra">
-                    <img src="/Dados/certificados/Excel-1.jpg" alt="Certificado de Excel">
-                    <p>Excel</p>
-                </article>
-
-                <article class="certificado-card certificado-extra">
-                    <img src="/Dados/certificados/Produtividade_Bing_Chat-1.jpg" 
-                    alt="Certificado de Produtividade Utilizando o BingChat">
-                    <p>Produtividade Utilizando o BingChat</p>
-                </article>
-
-                <article class="certificado-card certificado-extra">
-                    <img src="/Dados/certificados/Sensibilização para a segurança digital.png" 
-                            alt="Sensibilização para a segurança digital">
-                    <p>Sensibilização para a Segurança Digital</p>
-                </article>
-
-                 <article class="certificado-card certificado-extra">
-                    <img src="/Dados/certificados/educação financeira senac.jpeg" 
-                    alt="Certificado de Educação Financeira Senac">
-                    <p>Educação Financeira (Senac)</p>
-                </article>
-
-                 <article class="certificado-card certificado-extra">
-                    <img src="/Dados/certificados/design de interiores.jpeg" 
-                    alt="Design de Interiores">
-                    <p>Design de Interiores</p>
-                </article>
-
-                 <article class="certificado-card certificado-extra">
-                    <img src="/Dados/certificados/Desenvolvedor front-end.jpeg" 
-                    alt="Desenvolvedor front-end">
-                    <p>Desenvolvedor front-end</p>
-                </article>
-                
-                <p class="certificado-extra texto-extra">Para ver mais detralhes sobre os certificados, clique 
-                    no Linkedin que fica no final da página.</p>
-            
-            </div>
-
-            <button id="btn-ver-mais">Ver mais</button>
-
-        </section>
-
-        <!-- PROJETOS -->
-
-        <section id="projetos" class="secao">
-
-            <p class="secao-destaque">Um pouco do meu trabalho</p>
-
-            <h2>Meus projetos</h2>
-
-            <div class="projetos-grid">
-
-                <article class="projeto-card">
-
-                    <div class="projeto-numero">01</div>
-
-                    <h3>Viagens.com</h3>
-
-                    <p>
-                        Site de viagens desenvolvido com HTML, CSS e
-                        JavaScript, apresentando destinos pelo Brasil.
-                    </p>
-
-                    <div class="tecnologias">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                    </div>
-
-                    <a 
-                        href="https://site-do-cliente-pedro-philipe-ativi.vercel.app/" 
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="projeto-link">Ver projeto →
-                    </a>
-
-                </article>
-
-                <article class="projeto-card">
-
-                    <div class="projeto-numero">02</div>
-
-                    <h3>Clube Nautico Capibaribe</h3>
-
-                    <p>
-                        Página criada para apresentar a história do Nautico 
-                        de forma breve e aprofundada.
-                    </p>
-
-                    <div class="tecnologias">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                    </div>
-
-                    <a 
-                    href="https://historia-do-timba.vercel.app/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                     class="projeto-link">Ver projeto →
-                    </a>
-
-                </article>
-
-                <article class="projeto-card">
-
-                    <div class="projeto-numero">03</div>
-
-                    <h3>Bingo 2.0</h3>
-
-                    <p>
-                        Projeto desenvolvido para fazer um sorteio
-                        real de bingo.
-                    </p>
-
-                    <div class="tecnologias">
-                        <span>HTML</span>
-                    </div>
-
-                    <a 
-                    href="https://github.com/EduardoVieira-tec/Bingo-2.0" 
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="projeto-link">Ver projeto →
-                </a>
-
-                </article>
-
-            </div>
-
-        </section>
-
-        <!-- CONTATO -->
-
-        <section id="contato" class="secao contato">
-
-            <div class="contato-texto">
-
-                <p class="secao-destaque">Vamos conversar?</p>
-
-                <h2>Entre em contato</h2>
-
-                <p>
-                    Estou disponível para novas oportunidades, projetos
-                    e conexões profissionais.
-                </p>
-
-                <p>
-                    E-mail:
-                    <a href="mailto:eduardovsfilho@gmail.com">
-                        eduardovsfilho@gmail.com
-                    </a>
-                </p>
-
-            </div>
-
-        </section>
-
+            <a
+              href="https://github.com/EduardoVieira-tec/Bingo-2.0"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="projeto-link"
+              >Ver projeto →
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- CONTATO -->
+
+      <section id="contato" class="secao contato">
+        <div class="contato-texto">
+          <p class="secao-destaque">Vamos conversar?</p>
+
+          <h2>Entre em contato</h2>
+
+          <p>
+            Estou disponível para novas oportunidades, projetos e conexões
+            profissionais.
+          </p>
+
+          <p>
+            E-mail:
+            <a href="mailto:eduardovsfilho@gmail.com">
+              eduardovsfilho@gmail.com
+            </a>
+          </p>
+        </div>
+      </section>
     </main>
 
     <footer>
+      <p>&copy; 2026 Eduardo Vieira.</p>
 
-        <p>&copy; 2026 Eduardo Vieira.</p>
+      <div class="redes-sociais">
+        <a
+          href="https://github.com/EduardoVieira-tec"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
 
-        <div class="redes-sociais">
-
-            <a
-                href="https://github.com/EduardoVieira-tec"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                GitHub
-            </a>
-
-            <a
-                href="https://www.linkedin.com/in/eduardo-vieira-737712400/"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                LinkedIn
-            </a>
-
-        </div>
-
+        <a
+          href="https://www.linkedin.com/in/eduardo-vieira-737712400/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn
+        </a>
+      </div>
     </footer>
-    
-<script src="script.js"></script>
 
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>

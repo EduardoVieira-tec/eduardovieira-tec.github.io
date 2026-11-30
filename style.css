@@ -84,6 +84,55 @@ textarea {
     color: #38bdf8;
 }
 
+.certificado-card img {
+    cursor: zoom-in;
+}
+
+/* Fundo escuro que cobre a página */
+.certificado-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    padding: 60px 20px 20px;
+    background: rgba(0, 0, 0, 0.9);
+    align-items: center;
+    justify-content: center;
+}
+
+/* Mostra a janela quando estiver aberta */
+.certificado-modal.aberto {
+    display: flex;
+}
+
+/* Certificado ampliado */
+#certificado-ampliado {
+    display: block;
+    max-width: 90vw;
+    max-height: 85vh;
+    object-fit: contain;
+    cursor: default;
+}
+
+/* Botão X */
+.fechar-certificado {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    z-index: 1001;
+    border: none;
+    background: transparent;
+    color: #fff;
+    font-size: 42px;
+    font-weight: 400;
+    line-height: 1;
+    cursor: pointer;
+    appearance: none;
+}
+
+.fechar-certificado:hover {
+    color: #ccc;
+}
 .bnt-download{
 
   padding: 12px 24px;
