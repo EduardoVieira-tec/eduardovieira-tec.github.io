@@ -270,6 +270,17 @@ textarea {
 #nucleo-3d {
     width: 100%;
     height: 100%;
+    min-height: 0;
+
+    position: relative;
+    overflow: hidden;
+}
+
+#nucleo-3d canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    touch-action: pan-y;
 }
 
 .visual-legenda {
@@ -645,8 +656,28 @@ footer p {
 }
 
 /* =====================================================
-   13. TABLETS
+   13. ANIMAÇÃO DE ENTRADA DAS SEÇÕES
 ===================================================== */
+
+.revelar {
+    opacity: 0;
+    transform: translateY(45px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.revelar.visivel {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =====================================================
+   14. RESPONSIVIDADE
+===================================================== */
+
+/* TABLETS */
 
 @media (max-width: 900px) {
 
@@ -711,9 +742,7 @@ footer p {
     }
 }
 
-/* =====================================================
-   14. CELULARES
-===================================================== */
+/* CELULARES */
 
 @media (max-width: 600px) {
 
@@ -778,7 +807,13 @@ footer p {
     }
 
     .hero-visual {
+        width: 100%;
         height: 340px;
+    }
+
+    #nucleo-3d {
+        height: 100%;
+        min-height: 0;
     }
 
     .visual-legenda {
@@ -833,7 +868,7 @@ footer p {
 }
 
 /* =====================================================
-   15. ACESSIBILIDADE E MOVIMENTO
+   15. ACESSIBILIDADE
 ===================================================== */
 
 @media (prefers-reduced-motion: reduce) {
@@ -849,40 +884,7 @@ footer p {
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
     }
-}
 
-#nucleo-3d {
-    width: 100%;
-    height: 500px;
-    position: relative;
-}
-
-#nucleo-3d canvas {
-    display: block;
-    width: 100%;
-    height: 100%;
-}
-
-/* ==========================================
-   ANIMAÇÃO DE ENTRADA DAS SEÇÕES
-========================================== */
-
-.revelar {
-    opacity: 0;
-    transform: translateY(45px);
-
-    transition:
-        opacity 0.8s ease,
-        transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.revelar.visivel {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-/* Acessibilidade */
-@media (prefers-reduced-motion: reduce) {
     .revelar {
         opacity: 1;
         transform: none;
